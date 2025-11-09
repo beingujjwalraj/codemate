@@ -1,4 +1,4 @@
-# 🛠️ Coder Buddy
+# 🛠️ Coder Mate
 
 **Coder Buddy** is an AI-powered coding assistant built with [LangGraph](https://github.com/langchain-ai/langgraph).  
 It works like a multi-agent development team that can take a natural language request and transform it into a complete, working project — file by file — using real developer workflows.
@@ -11,9 +11,8 @@ It works like a multi-agent development team that can take a natural language re
 - **Architect Agent** – Breaks down the plan into specific engineering tasks with explicit context for each file.
 - **Coder Agent** – Implements each task, writes directly into files, and uses available tools like a real developer.
 
-<div style="text-align: center;">
-    <img src="resources/coder_buddy_diagram.png" alt="Coder Agent Architecture" width="90%"/>
-</div>
+<img width="3840" height="448" alt="coder_buddy_diagram" src="https://github.com/user-attachments/assets/11423a0a-9cb2-45d1-85b9-eab87bb0870d" />
+
 
 ---
 
@@ -38,4 +37,3 @@ Now that we are done with all the set-up & installation steps we can start the a
 - Create a simple blog API in FastAPI with a SQLite database.
 
 ---
-Copyright©️ Codebasics Inc. All rights reserved.
